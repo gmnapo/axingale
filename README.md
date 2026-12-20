@@ -2,19 +2,9 @@
 # AXIngale: Real-time Audio Effects Processor
 
 *Team: [jonnysciar](https://github.com/jonnysciar), [gmnapo](https://github.com/gmnapo), [damianopasquini02](https://github.com/damianopasquini02), Rin* \
-*2025–2026*
+*A.Y. 2025–2026*
 
 A real-time stereo audio effects processor targeted at the Digilent Basys-3 FPGA board (based on Xilinx's Artix-7), using the Digilent **Pmod I2S2** as a 24-bit / 44.1 kHz stereo audio source and sink, and the Digilent **Pmod JSTK2** as an interactive controller.
-
-## Table of Contents
-
-1. [Getting Started](#getting-started)
-2. [System Architecture](#system-architecture)
-3. [Module Reference](#module-reference)
-   - [Audio Processor](#audio-processor)
-   - [Interfaces](#top-level-infrastructure)
-4. [Controls](#controls)
-5. [Known Bugs](#known-bugs)
 
 ## Getting Started
 
